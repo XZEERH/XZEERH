@@ -2,7 +2,7 @@
 const metadata = {
   namaLengkap: "Razeerh",
   namaPanggilan: "Rajer",
-  profesi: "Frontend Developer", "Web Scraping", "Solo Developer",
+  profesi: ["Frontend Developer", "Web Scraping", "Solo Developer"],
   domisili: "Hiroshima, Japanese",
   bio: "Focus on upgrading my skills, and focus on improving my life.",
   keahlian: ["HTML", "CSS", "JavaScript", "React", "Next.js"],
