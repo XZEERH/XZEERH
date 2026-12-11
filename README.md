@@ -1,3 +1,4 @@
+```
 const metadata = {
   namaLengkap: "Razeerh",
   namaPanggilan: "Rajer",
@@ -13,3 +14,4 @@ const metadata = {
 };
 
 export default metadata;
+```
