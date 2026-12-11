@@ -1,9 +1,15 @@
-<p align="center">
-  <a href="https://github.com/XZEERH">
-    <img src="https://files.catbox.moe/9bwp2x.png" alt="Razeerh" width="100%" />
-  </a>
-</p>
-  
-  
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=XZEERH&theme=tokyonight&hide_border=true" />
-</div>
+const metadata = {
+  namaLengkap: "Razeerh",
+  namaPanggilan: "Rajer",
+  profesi: "Frontend Developer", "Web Scraping", "Solo Developer",
+  domisili: "Hiroshima, Japanese",
+  bio: "Focus on upgrading my skills, and focus on improving my life.",
+  keahlian: ["HTML", "CSS", "JavaScript", "React", "Next.js"],
+  mediaSosial: {
+    email: "razeerh08.com",
+    tiktok: "https://www.tiktok.com/@razeerh.edukasi",
+    portofolio: "https://razeerh-dev.vercel.app",
+  },
+};
+
+export default metadata;
